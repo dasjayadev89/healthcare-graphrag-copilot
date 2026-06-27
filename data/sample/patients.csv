@@ -1,0 +1,7 @@
+patient_id,age_group,payer
+P001,45-64,Commercial
+P002,65+,Medicare
+P003,18-44,Medicaid
+P004,65+,Medicare
+P005,45-64,Commercial
+

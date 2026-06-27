@@ -1,0 +1,7 @@
+encounter_id,readmitted_30d,readmission_type
+E001,0,none
+E002,1,unplanned
+E003,0,none
+E004,1,unplanned
+E005,0,none
+
